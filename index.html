@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2027 AI Engineer Roadmap Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="hero-text">
+      <div class="kicker">Personal tracker · built from the @after_hour.notes 2027 roadmap</div>
+      <h1>From tutorial coder to <em>2027 AI engineer.</em></h1>
+      <p class="sub">Each tab is one role and holds everything for it: the roadmap, a week-by-week plan, code traps, interview questions, resources and notes. Start with <b>Shared Core</b>, then pick one role.</p>
+      <div class="save-row">
+        <span class="saved" id="savedBadge">● Progress auto-saved in this browser</span>
+        <button class="btn sm" id="exportBtn">⬇ Download backup</button>
+        <label class="btn sm">⬆ Restore backup<input type="file" id="importFile" accept=".json" hidden></label>
+        <button class="btn sm" id="cloudBtn">☁ Cloud sync</button>
+        <span class="cloudstat" id="cloudStat"></span>
+      </div>
+      <div class="cloud card" id="backupPanel" hidden>
+        <div class="h3">📋 Backup code</div>
+        <p class="hint">If the download doesn't start, use this instead. <b>To back up:</b> click <b>Copy code</b> (or click inside the box, press Ctrl+A then Ctrl+C) and paste it into a Google Doc, a note or an email to yourself. <b>To restore:</b> paste a saved code into the box and click <b>Load this code</b>.</p>
+        <textarea class="notes" id="backupTa" style="min-height:120px;font:12px var(--mono)" spellcheck="false"></textarea>
+        <div class="cloudrow" style="margin-top:8px">
+          <button class="btn" id="bkCopy">Copy code</button>
+          <button class="btn" id="bkLoad">Load this code</button>
+          <button class="btn ghost" id="bkClose">Close</button>
+          <span class="cloudstat" id="bkStat"></span>
+        </div>
+      </div>
+      <div class="cloud card" id="cloudPanel" hidden>
+        <div class="h3">☁ Save progress to the web (GitHub Gist)</div>
+        <p class="hint">Your progress is stored in a <b>private</b> Gist on your own GitHub account, so it follows you to any browser or device. It syncs automatically a few seconds after each change.</p>
+        <ol class="steps">
+          <li>Open <a href="https://github.com/settings/tokens" target="_blank" rel="noopener">github.com/settings/tokens</a> → <b>Generate new token (classic)</b>.</li>
+          <li>Tick only the <b>gist</b> scope, set an expiry, and generate it.</li>
+          <li>Paste the token below and click <b>Connect</b>. On another device, paste the same token and it will find your saved Gist automatically.</li>
+        </ol>
+        <div class="cloudrow">
+          <input type="password" id="ghToken" placeholder="ghp_… or github_pat_…" autocomplete="off">
+          <button class="btn" id="ghConnect">Connect</button>
+          <button class="btn ghost" id="ghPull">Pull now</button>
+          <button class="btn ghost" id="ghPush">Push now</button>
+          <button class="btn ghost" id="ghDisconnect">Disconnect</button>
+        </div>
+        <p class="hint" style="margin:8px 0 0">The token is kept only in this browser's storage. It can only read and write Gists, and you can revoke it on GitHub anytime. Don't use this on a shared computer.</p>
+        <div class="cloudlog" id="cloudLog"></div>
+      </div>
+    </div>
+    <div class="overall">
+      <div class="ring big" id="overallRing"><div class="ring-in"><b id="overallPct">0%</b><span>ALL TRACKS</span></div></div>
+      <div class="minibars" id="minibars"></div>
+    </div>
+  </header>
+
+  <nav class="tabs" id="tabs"></nav>
+  <main id="track"></main>
+
+  <footer>Source: <a href="https://afterhournotes-resources.github.io/guides/ai-product-engineer-2027-roadmap/" target="_blank" rel="noopener">2027 AI Career Roadmaps</a> by @after_hour.notes. Taken from the page: the AI Product Engineer steps, the 4 Shared Core traps, and the audit prompt. Everything else (the other tracks' steps, weekly plans, extra traps, interview questions) is my addition based on the page's summaries and standard practice. Resource links go to each project's homepage. Progress is saved in this browser's storage, so use "Download backup" to keep a copy.</footer>
+</div>
+<script src="https://artifactcdn.diabrowser.engineering/ajax/libs/Chart.js/chart.umd.js"></script>
+<script>window.TRACKS=[];window.RES={};</script>
+<script src="resources.js"></script>
+<script src="t-core.js"></script>
+<script src="t-product.js"></script>
+<script src="t-fde.js"></script>
+<script src="t-agentic.js"></script>
+<script src="t-aiops.js"></script>
+<script src="t-applied.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
