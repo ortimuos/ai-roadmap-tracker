@@ -234,6 +234,12 @@ $("#ghPush").onclick=()=>{if(!tok())return clog("Connect first.");push();};
 $("#ghDisconnect").onclick=()=>{localStorage.removeItem(TK);localStorage.removeItem(GK);cstat("");clog("Disconnected. Your Gist stays on GitHub; local progress is kept.");};
 window.addEventListener("beforeunload",()=>{if(pushTimer&&tok()){clearTimeout(pushTimer);push();}});
 
+/* ---------- hidden settings: open with #settings in the URL or Ctrl+Shift+S ---------- */
+function setAdmin(on){document.body.classList.toggle("admin",on);if(!on){$("#cloudPanel").hidden=true;$("#backupPanel").hidden=true;}}
+setAdmin(location.hash==="#settings");
+window.addEventListener("hashchange",()=>setAdmin(location.hash==="#settings"));
+window.addEventListener("keydown",e=>{if(e.ctrlKey&&e.shiftKey&&(e.key==="S"||e.key==="s")){e.preventDefault();setAdmin(!document.body.classList.contains("admin"));}});
+
 header();renderTrack();
-if(tok())pull(false);else cstat("☁ Not synced");
+if(tok())pull(false);else cstat("");
 })();

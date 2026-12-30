@@ -176,6 +176,8 @@ pre.fix{background:#14351f;color:#d7f5df}
 .btn.ghost{border-color:var(--line);color:var(--muted)}
 textarea.notes{width:100%;min-height:220px;font:14px/1.55 var(--body);border:1.5px solid var(--line);border-radius:10px;padding:12px;background:#fff;resize:vertical}
 .toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+.admin-only{display:none !important}
+body.admin .admin-only{display:inline-flex !important}
 .cloud{margin-top:14px;border-color:#1c5d99}
 .cloud .steps{margin:0 0 10px;padding-left:20px;font-size:13.5px}
 .cloud .steps li{margin:3px 0}

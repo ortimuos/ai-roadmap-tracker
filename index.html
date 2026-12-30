@@ -14,10 +14,10 @@
       <h1>From tutorial coder to <em>2027 AI engineer.</em></h1>
       <p class="sub">Each tab is one role and holds everything for it: the roadmap, a week-by-week plan, code traps, interview questions, resources and notes. Start with <b>Shared Core</b>, then pick one role.</p>
       <div class="save-row">
-        <span class="saved" id="savedBadge">● Progress auto-saved in this browser</span>
-        <button class="btn sm" id="exportBtn">⬇ Download backup</button>
-        <label class="btn sm">⬆ Restore backup<input type="file" id="importFile" accept=".json" hidden></label>
-        <button class="btn sm" id="cloudBtn">☁ Cloud sync</button>
+        <span class="saved admin-only" id="savedBadge">● Progress auto-saved in this browser</span>
+        <button class="btn sm admin-only" id="exportBtn">⬇ Download backup</button>
+        <label class="btn sm admin-only">⬆ Restore backup<input type="file" id="importFile" accept=".json" hidden></label>
+        <button class="btn sm admin-only" id="cloudBtn">☁ Cloud sync</button>
         <span class="cloudstat" id="cloudStat"></span>
       </div>
       <div class="cloud card" id="backupPanel" hidden>
@@ -59,7 +59,7 @@
   <nav class="tabs" id="tabs"></nav>
   <main id="track"></main>
 
-  <footer>Source: <a href="https://afterhournotes-resources.github.io/guides/ai-product-engineer-2027-roadmap/" target="_blank" rel="noopener">2027 AI Career Roadmaps</a> by @after_hour.notes. Taken from the page: the AI Product Engineer steps, the 4 Shared Core traps, and the audit prompt. Everything else (the other tracks' steps, weekly plans, extra traps, interview questions) is my addition based on the page's summaries and standard practice. Resource links go to each project's homepage. Progress is saved in this browser's storage, so use "Download backup" to keep a copy.</footer>
+  <footer>Source: <a href="https://afterhournotes-resources.github.io/guides/ai-product-engineer-2027-roadmap/" target="_blank" rel="noopener">2027 AI Career Roadmaps</a> by @after_hour.notes. Taken from the page: the AI Product Engineer steps, the 4 Shared Core traps, and the audit prompt. Everything else (the other tracks' steps, weekly plans, extra traps, interview questions) is my addition based on the page's summaries and standard practice. Resource links go to each project's homepage. Progress is saved in your browser.</footer>
 </div>
 <script src="https://artifactcdn.diabrowser.engineering/ajax/libs/Chart.js/chart.umd.js"></script>
 <script>window.TRACKS=[];window.RES={};</script>
